@@ -1094,7 +1094,7 @@
     "弗",
     "以弗所书"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "PHP",
@@ -1113,7 +1113,7 @@
     "腓",
     "腓立比书"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "COL",
@@ -1132,7 +1132,7 @@
     "西",
     "歌罗西书"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "1TH",

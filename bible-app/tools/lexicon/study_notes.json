@@ -495,6 +495,162 @@
    "book": "MRK",
    "pos": "noun",
    "note": "‘Centurion’ (WEB “centurion”, 15:39): a Roman officer over about a hundred soldiers. 百 hundred + 夫 men + 长 head."
+  },
+  "以巴弗提": {
+   "book": "PHP",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Epaphroditus — a believer from Philippi who brought the church’s gift to Paul and fell ill; WEB “Epaphroditus” (2:25). A transliteration, not listed in CC-CEDICT."
+  },
+  "便雅悯": {
+   "book": "PHP",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Benjamin — the Israelite tribe Paul belonged to; WEB “the tribe of Benjamin” (3:5). A transliteration, not listed in CC-CEDICT."
+  },
+  "友阿蝶": {
+   "book": "PHP",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Euodia — a woman in the church at Philippi whom Paul urges to agree with Syntyche; WEB “Euodia” (4:2). A transliteration, not listed in CC-CEDICT."
+  },
+  "循都基": {
+   "book": "PHP",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Syntyche — a woman in the church at Philippi; WEB “Syntyche” (4:2). A transliteration, not listed in CC-CEDICT."
+  },
+  "革利免": {
+   "book": "PHP",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Clement — one of Paul’s fellow workers at Philippi; WEB “Clement” (4:3). A transliteration, not listed in CC-CEDICT."
+  },
+  "执事": {
+   "book": "PHP",
+   "pos": "noun",
+   "note": "‘Deacons, servants’ — church officers (WEB “servants”, 1:1). The dictionary’s first sense ‘to perform one’s job’ is not the sense here."
+  },
+  "交通": {
+   "book": "PHP",
+   "pos": "noun",
+   "note": "‘Fellowship, sharing’ (WEB “fellowship of the Spirit”, 2:1). In modern Chinese 交通 usually means traffic or transport — not the sense in the CUV."
+  },
+  "推基古": {
+   "book": "EPH",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Tychicus — Paul’s fellow worker who carried this letter; WEB “Tychicus” (6:21). A transliteration, not listed in CC-CEDICT."
+  },
+  "两下": {
+   "book": "EPH",
+   "pos": "noun",
+   "note": "‘Both sides’ — here Jews and Gentiles (WEB “made both one”, 2:14). Not the dictionary’s ‘twice’."
+  },
+  "火箭": {
+   "book": "EPH",
+   "pos": "noun",
+   "note": "‘Flaming arrows’ (WEB “fiery darts”, 6:16): 火 fire + 箭 arrow. The modern meaning ‘rocket’ is not the sense here."
+  },
+  "老底嘉": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Laodicea — a city near Colossae in Asia Minor; WEB “Laodicea” (2:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "以巴弗": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Epaphras — the Colossian who first taught them the gospel; WEB “Epaphras” (1:7). A transliteration, not listed in CC-CEDICT."
+  },
+  "马可": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Mark — Barnabas’ cousin, traditionally the author of the Gospel of Mark (马可福音); WEB “Mark the cousin of Barnabas” (4:10)."
+  },
+  "西古提": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Scythian — a people from north of the Black Sea, regarded by Greeks as the most uncivilized; WEB “Scythian” (3:11). A transliteration, not listed in CC-CEDICT."
+  },
+  "推基古@COL": {
+   "w": "推基古",
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Tychicus — Paul’s fellow worker who carried this letter; WEB “Tychicus” (4:7). A transliteration, not listed in CC-CEDICT."
+  },
+  "阿尼西谋": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Onesimus — a Colossian believer, the runaway slave of Paul’s letter to Philemon; WEB “Onesimus” (4:9). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚里达古": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Aristarchus — Paul’s fellow prisoner; WEB “Aristarchus” (4:10). A transliteration, not listed in CC-CEDICT."
+  },
+  "巴拿巴": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Barnabas — Paul’s early missionary partner; WEB “Barnabas” (4:10). A transliteration, not listed in CC-CEDICT."
+  },
+  "耶数": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Jesus (also called Justus) — a Jewish believer with Paul; the CUV writes 耶数 to keep him distinct from 耶稣; WEB “Jesus who is called Justus” (4:11)."
+  },
+  "犹士都": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Justus — the other name of 耶数; WEB “Justus” (4:11). A transliteration, not listed in CC-CEDICT."
+  },
+  "希拉坡里": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Hierapolis — a city near Laodicea and Colossae; WEB “Hierapolis” (4:13). A transliteration, not listed in CC-CEDICT."
+  },
+  "底马": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Demas — one of Paul’s fellow workers; WEB “Demas” (4:14). A transliteration, not listed in CC-CEDICT."
+  },
+  "宁法": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Nympha(s) — a believer in Laodicea whose house hosted a church. The CUV reads ‘her house’ (她家里), following manuscripts with the woman’s name Nympha; WEB “Nymphas” (4:15). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚基布": {
+   "book": "COL",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Archippus — a church worker at Colossae; WEB “Archippus” (4:17). A transliteration, not listed in CC-CEDICT."
+  },
+  "理学": {
+   "book": "COL",
+   "pos": "noun",
+   "note": "‘Philosophy’ (WEB “his philosophy”, 2:8). In modern Chinese 理学 usually means Neo-Confucianism or natural science — not the sense here."
+  },
+  "小学": {
+   "book": "COL",
+   "pos": "noun",
+   "note": "‘Elementary principles’ — basic rules or spirits of the world (WEB “elemental spirits of the world”, 2:8). Not ‘primary school’, its modern meaning."
+  },
+  "发明": {
+   "book": "COL",
+   "pos": "verb",
+   "note": "‘To make clear, reveal’ (WEB “that I may reveal it”, 4:4). The modern meaning ‘to invent’ is not the sense here."
   }
  }
 }

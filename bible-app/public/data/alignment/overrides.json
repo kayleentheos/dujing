@@ -89,5 +89,35 @@
     "zh": "此节在和合本正文中从缺；和合本在15:27的小注中列出“有古卷加：〔28〕这就应了经上的话说：他被列在罪犯之中。”"
    }
   }
+ ],
+ "EPH": [
+  {
+   "web": [
+    "EPH.6.2",
+    "EPH.6.3"
+   ],
+   "cuv": [
+    "EPH.6.2"
+   ],
+   "note": {
+    "en": "Combined verses, no text missing. The CUV prints 6:2–3 (the commandment “Honor your father and mother” and its promise) as one verse; the WEB gives them as verses 2 and 3.",
+    "zh": "经节合并，并无缺文：和合本把6:2–3合为一节；WEB分作第2、3节。"
+   }
+  }
+ ],
+ "COL": [
+  {
+   "web": [
+    "COL.2.20",
+    "COL.2.21"
+   ],
+   "cuv": [
+    "COL.2.20"
+   ],
+   "note": {
+    "en": "Combined verses, no text missing. The CUV prints 2:20–21 as one verse, ending with the rules “不可拿、不可尝、不可摸”; the WEB gives that list (“Don’t handle, nor taste, nor touch”) as verse 21.",
+    "zh": "经节合并，并无缺文：和合本把2:20–21合为一节，“不可拿、不可尝、不可摸”在其中；WEB把这句列为第21节。"
+   }
+  }
  ]
 }

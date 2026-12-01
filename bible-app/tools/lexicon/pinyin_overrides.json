@@ -54,7 +54,10 @@
   "伯赛大": "bó sài dà",
   "低加坡里": "dī jiā pō lǐ",
   "祭司长": "jì sī zhǎng",
-  "嗳": "āi"
+  "嗳": "āi",
+  "空跑": "kōng pǎo",
+  "灭尽": "miè jìn",
+  "妻子": "qī zi"
  },
  "occurrences": {
   "JHN.7.12#1": {
@@ -726,6 +729,306 @@
    "py": "hāi",
    "reviewed": true,
    "why": "interjection ‘Ha!’ (CC-CEDICT hai1), not ké ‘cough’; found by the audio check"
+  },
+  "PHP.2.5#7": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…的心为心: take … as your mind"
+  },
+  "PHP.2.6#15": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为强夺的: regard as something to be grasped"
+  },
+  "PHP.2.9#7": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "升为至高: exalted to the highest"
+  },
+  "PHP.2.17#5": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为供献的祭物: as an offering"
+  },
+  "PHP.3.8#17": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为至宝: regard as the supreme treasure"
+  },
+  "PHP.3.19#20": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…羞辱为荣耀: glory in their shame"
+  },
+  "PHP.3.19#28": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以地上的事为念: set their minds on earthly things"
+  },
+  "PHP.4.18#29": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为神所收纳: passive, accepted by God"
+  },
+  "PHP.1.5#9": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 同心合意地兴旺"
+  },
+  "PHP.3.18#19": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 流泪地告诉"
+  },
+  "PHP.4.16#9": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 一次两次地打发"
+  },
+  "PHP.1.23#16": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "好得无比: complement"
+  },
+  "PHP.1.27#38": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得稳: complement"
+  },
+  "PHP.4.1#29": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得稳: complement"
+  },
+  "PHP.3.14#6": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "要得…奖赏: to win the prize"
+  },
+  "PHP.4.12#3": {
+   "w": "处",
+   "py": "chǔ",
+   "reviewed": true,
+   "why": "处卑贱: to be in humble circumstances"
+  },
+  "PHP.4.12#9": {
+   "w": "处",
+   "py": "chǔ",
+   "reviewed": true,
+   "why": "处丰富: to be in abundance"
+  },
+  "PHP.3.14#18": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "召我来得的奖赏: the prize he calls me to win"
+  },
+  "EPH.1.13#31": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以圣灵为印记: the Spirit as a seal"
+  },
+  "EPH.2.3#24": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "本为可怒之子: were by nature children of wrath"
+  },
+  "EPH.2.16#15": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "归为一体: made into one body"
+  },
+  "EPH.2.20#15": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以基督为房角石: Christ as the cornerstone"
+  },
+  "EPH.3.6#14": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "同为后嗣: fellow heirs"
+  },
+  "EPH.3.6#18": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "同为一体: fellow members of the body"
+  },
+  "EPH.4.1#1": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "为主被囚: prisoner for the Lord"
+  },
+  "EPH.4.25#16": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "互相为肢体: members of one another"
+  },
+  "EPH.6.8#10": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为奴的: one who is a slave"
+  },
+  "EPH.2.21#5": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "联络得合式: complement"
+  },
+  "EPH.4.16#5": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "联络得合式: complement"
+  },
+  "EPH.6.13#29": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得住: complement"
+  },
+  "EPH.3.12#15": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 笃信不疑地来到"
+  },
+  "EPH.4.17#9": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 确实地说"
+  },
+  "EPH.5.5#3": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 确实地知道"
+  },
+  "EPH.5.19#15": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 口唱心和地赞美"
+  },
+  "EPH.4.14#6": {
+   "w": "中",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "中了人的诡计: fall for (be hit by) trickery"
+  },
+  "EPH.4.19#3": {
+   "w": "尽",
+   "py": "jìn",
+   "reviewed": true,
+   "why": "丧尽: completely lost"
+  },
+  "EPH.6.20#20": {
+   "w": "尽",
+   "py": "jìn",
+   "reviewed": true,
+   "why": "当尽的本分: the duty I ought to fulfil"
+  },
+  "EPH.3.18#12": {
+   "w": "长",
+   "py": "cháng",
+   "reviewed": true,
+   "why": "长阔高深: length and breadth"
+  },
+  "EPH.4.7#9": {
+   "w": "量",
+   "py": "liáng",
+   "reviewed": true,
+   "why": "所量给: measured out"
+  },
+  "EPH.5.5#28": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "无分: have no share in"
+  },
+  "COL.1.26#16": {
+   "w": "了",
+   "py": "le",
+   "reviewed": true,
+   "why": "显明了: sentence-final particle"
+  },
+  "COL.1.21#14": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "与他为敌: be his enemies"
+  },
+  "COL.3.11#26": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为奴的: one who is a slave"
+  },
+  "COL.3.15#18": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "归为一体: in one body"
+  },
+  "COL.3.24#9": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "得着基业为赏赐: the inheritance as reward"
+  },
+  "COL.2.9#11": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 有形有体地居住"
+  },
+  "COL.4.12#25": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 竭力地祈求"
+  },
+  "COL.1.25#24": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "传得全备: complement"
+  },
+  "COL.4.12#45": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得稳: complement"
+  },
+  "COL.4.17#10": {
+   "w": "尽",
+   "py": "jìn",
+   "reviewed": true,
+   "why": "尽你…的职分: fulfil your ministry"
   }
  },
  "review_chars": "着了得地还都为行长重中传应觉那便少好曾尽处差数相当种降分背量难教会只发将乐恶调散间正朝和场似乎干几血落薄露撒缝圈铺漂载斗咳擘省藏塞担称没倒宿强",
