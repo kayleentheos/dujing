@@ -10,7 +10,7 @@ with the World English Bible, every word tappable, vocabulary + spaced repetitio
 - No invented pinyin or definitions: readings come from pypinyin + CC-CEDICT, corrected only through documented overrides; dictionary senses come from CC-CEDICT; study notes are clearly ours.
 - Chinese first; English only on demand. Dictionary opens on click/tap, never hover.
 - Audio is real Azure TTS (voice `zh-CN-YunyangNeural`); chapters not checked by speech-to-text say so in the player.
-- **Secrets never enter the repo or the chat.** The Azure key lives in a file outside the repo (`$SECRETS`, default `/home/claude/.secrets`, files `azure_key`, `azure_region`). In a new chat, Kayleen copies that file into a folder shared from her computer; Claude reads it from there.
+- **Secrets never enter the repo or the chat.** The Azure key lives in a file outside the repo (`$SECRETS`, default `/home/claude/.secrets`, files `azure_speech_key`, `azure_speech_region`). In a new chat, Kayleen copies that file into a folder shared from her computer; Claude reads it from there.
 - Personal data backups (`dujing-backup-*.json`) are never committed.
 
 ## Layout
@@ -26,17 +26,20 @@ dujing/             the future web app (Next.js + TypeScript, npm workspaces) �
 Live website: **https://dujing-public.vercel.app** — Vercel project `dujing-public`, Root Directory `bible-app/public`, preset Other, no build; every push to `main` redeploys automatically (saves to the browser; no accounts yet).
 Claude artifact (private, synced to Kayleen's Claude account; updated only by hand) slug: `c0ef4150-c2f3-4cfa-8fbb-28a276ac63bf` (multi-file; publish with `publish_files`; last published version 1795327516-d422).
 
-## Status (2026-11-18)
+## Status (2026-11-30)
 | Book | Text + words + dictionary | Audio |
 |---|---|---|
 | John 约翰福音 (21) | ✓ | ✓ checked |
 | 1 John 约翰一书 (5) | ✓ | ✓ checked |
 | 2 John, 3 John | ✓ | ✓ checked |
 | Mark 马可福音 (16) | ✓ | ✓ checked |
+| Philippians 腓立比书 (4) | ✓ | ✓ voice only |
+| Ephesians 以弗所书 (6) | ✓ | ✓ voice only |
+| Colossians 歌罗西书 (4) | ✓ | ✓ voice only |
 
 Plan ("Option A": Claude Pro, Azure pay-as-you-go, voice only, no speech checks): about 30 sessions;
 finish ≈ mid-February 2027 at 3 sessions/week. Remaining ≈ 876k characters ≈ 55 h audio ≈ $13 TTS.
-Suggested next: Philippians, Ephesians, Colossians, James, 1–2 Peter, Ruth, Jonah, then Luke, Acts, Genesis…
+Suggested next: James, 1–2 Peter, Ruth, Jonah, then Luke, Acts, Genesis…
 
 ## Setup in a fresh session
 ```bash
@@ -67,6 +70,8 @@ Also: `redo BOOK CH` re-records chapters after fixing a reading. Library reading
 - Occurrence overrides are keyed `VERSEID#tokenIndex` (punctuation counts); they shift if segmentation changes.
 - Azure rejects some phonemes (e.g. "lve" for 加略): leave those unforced.
 - `build/` (bundles, clips, review packets) is not in git; without it, fixing one verse means re-recording the chapter.
+- Combined CUV verses (EPH 6:2–3, COL 2:20–21) need an alignment override; prepare stops and shows them.
+- Azure resource `chinese-english-bible-reading` (East US) is on the Free tier (0.5M characters/month); fine for a few books a month, upgrade before long OT runs.
 - Audio is ~73 MB in git for the NT so far; reassess before the Old Testament (Git LFS or external storage).
 
 ## Open items
