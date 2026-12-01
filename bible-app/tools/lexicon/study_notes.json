@@ -651,6 +651,89 @@
    "book": "COL",
    "pos": "verb",
    "note": "‘To make clear, reveal’ (WEB “that I may reveal it”, 4:4). The modern meaning ‘to invent’ is not the sense here."
+  },
+  "美容": {
+   "book": "JAS",
+   "pos": "noun",
+   "note": "‘Beauty, fair appearance’ of a flower (WEB “the beauty of its appearance”, 1:11). Not the modern sense ‘cosmetics, beauty treatment’."
+  },
+  "恋爱": {
+   "book": "JAS",
+   "pos": "verb",
+   "note": "Here ‘to long for, yearn’ (WEB “yearns jealously”, 4:5), said of the Spirit God placed in us. Not romantic love, its usual modern meaning."
+  },
+  "属地": {
+   "book": "JAS",
+   "pos": "adjective",
+   "note": "‘Earthly, belonging to the earth’ (WEB “earthly”, 3:15): 属 belonging to + 地 earth. Not the dictionary’s ‘dependency (territory)’."
+  },
+  "本都": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Pontus — a Roman province on the south coast of the Black Sea; WEB “Pontus” (1:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "加拉太": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Galatia — a Roman province in central Asia Minor; WEB “Galatia” (1:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "加帕多家": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Cappadocia — a Roman province in eastern Asia Minor; WEB “Cappadocia” (1:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "庇推尼": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Bithynia — a Roman province in north-west Asia Minor; WEB “Bithynia” (1:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "马可@1PE": {
+   "w": "马可",
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Mark — whom Peter calls ‘my son’, traditionally the author of the Gospel of Mark (马可福音); WEB “Mark, my son” (5:13)."
+  },
+  "撒拉": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "override_dictionary": true,
+   "note": "Sarah — Abraham’s wife, held up as an example; WEB “So Sarah obeyed Abraham” (3:6). Not the Salar people that the dictionary lists."
+  },
+  "西拉": {
+   "book": "1PE",
+   "pos": "proper name",
+   "translit": true,
+   "override_dictionary": true,
+   "note": "Silas (Silvanus) — Paul’s companion, who helped Peter send this letter; WEB “Through Silvanus” (5:12). Not the grape variety the dictionary lists."
+  },
+  "罗得": {
+   "book": "2PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Lot — Abraham’s nephew, rescued from Sodom; WEB “righteous Lot” (2:7). A transliteration, not listed in CC-CEDICT."
+  },
+  "巴兰": {
+   "book": "2PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Balaam — a prophet hired to curse Israel, rebuked by his donkey; WEB “the way of Balaam” (2:15). A transliteration, not listed in CC-CEDICT."
+  },
+  "比珥": {
+   "book": "2PE",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Beor — Balaam’s father; WEB “the son of Beor” (2:15). A transliteration, not listed in CC-CEDICT."
+  },
+  "经书": {
+   "book": "2PE",
+   "pos": "noun",
+   "note": "‘Scriptures’ (WEB “the other Scriptures”, 3:16). In Chinese tradition 经书 also means the Confucian classics."
   }
  }
 }

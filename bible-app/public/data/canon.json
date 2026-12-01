@@ -1280,7 +1280,7 @@
     "雅",
     "雅各书"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "1PE",
@@ -1298,7 +1298,7 @@
    "abbr": [
     "彼前"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "2PE",
@@ -1316,7 +1316,7 @@
    "abbr": [
     "彼后"
    ],
-   "imported": false
+   "imported": true
   },
   {
    "code": "1JN",

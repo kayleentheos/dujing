@@ -57,7 +57,10 @@
   "嗳": "āi",
   "空跑": "kōng pǎo",
   "灭尽": "miè jìn",
-  "妻子": "qī zi"
+  "妻子": "qī zi",
+  "定为": "dìng wéi",
+  "吃得饱": "chī de bǎo",
+  "烧尽": "shāo jìn"
  },
  "occurrences": {
   "JHN.7.12#1": {
@@ -1029,6 +1032,240 @@
    "py": "jìn",
    "reviewed": true,
    "why": "尽你…的职分: fulfil your ministry"
+  },
+  "JAS.1.12#16": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "必得生命的冠冕: will receive the crown"
+  },
+  "JAS.2.16#16": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "穿得暖: complement"
+  },
+  "JAS.2.23#16": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "算为他的义: counted as righteousness"
+  },
+  "JAS.3.9#8": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为主、为父的: who is Lord and Father"
+  },
+  "JAS.4.4#11": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "与世俗为友: be friends with the world"
+  },
+  "JAS.4.4#17": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "与神为敌: be an enemy of God"
+  },
+  "JAS.4.4#26": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "与世俗为友: be friends with the world"
+  },
+  "JAS.4.4#34": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "与神为敌: be an enemy of God"
+  },
+  "JAS.1.22#3": {
+   "w": "行",
+   "py": "xíng",
+   "reviewed": true,
+   "why": "行道: do the word"
+  },
+  "JAS.1.25#28": {
+   "w": "行",
+   "py": "xíng",
+   "reviewed": true,
+   "why": "行出来: put into practice"
+  },
+  "JAS.1.4#3": {
+   "w": "当",
+   "py": "dāng",
+   "reviewed": true,
+   "why": "也当成功: should complete its work"
+  },
+  "JAS.5.5#7": {
+   "w": "好",
+   "py": "hào",
+   "reviewed": true,
+   "why": "好宴乐: loved luxury"
+  },
+  "JAS.1.11#17": {
+   "w": "没",
+   "py": "mò",
+   "reviewed": true,
+   "why": "消没: perish, vanish"
+  },
+  "1PE.2.7#9": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "就为宝贵: he is precious"
+  },
+  "1PE.2.13#1": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "为主的缘故: for the Lord's sake"
+  },
+  "1PE.3.3#14": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "…为妆饰: as adornment"
+  },
+  "1PE.3.4#11": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "…为妆饰: as adornment"
+  },
+  "1PE.3.5#10": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以此为妆饰: adorned themselves with this"
+  },
+  "1PE.3.15#4": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "尊主基督为圣: sanctify Christ as Lord"
+  },
+  "1PE.4.19#12": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "一心为善: do good"
+  },
+  "1PE.5.12#12": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "看为忠心: consider faithful"
+  },
+  "1PE.1.10#10": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "要得恩典: would receive grace"
+  },
+  "1PE.1.11#16": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "后来得荣耀: the glories that follow"
+  },
+  "1PE.5.4#10": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "必得…冠冕: will receive the crown"
+  },
+  "1PE.5.12#42": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得住: complement"
+  },
+  "1PE.1.10#17": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 详细地寻求"
+  },
+  "1PE.1.24#6": {
+   "w": "尽",
+   "py": "jìn",
+   "reviewed": true,
+   "why": "尽都如草: all are like grass"
+  },
+  "1PE.3.9#5": {
+   "w": "还",
+   "py": "huán",
+   "reviewed": true,
+   "why": "以辱骂还辱骂: return insult for insult"
+  },
+  "2PE.2.13#39": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…诡诈为快乐: take pleasure in deceit"
+  },
+  "2PE.2.21#17": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "不晓得为妙: better not to have known"
+  },
+  "2PE.3.15#7": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为得救的因由: regard as salvation"
+  },
+  "2PE.1.4#33": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "有分: have a share"
+  },
+  "2PE.3.3#10": {
+   "w": "好",
+   "py": "hào",
+   "reviewed": true,
+   "why": "好讥诮的人: mockers"
+  },
+  "2PE.3.16#27": {
+   "w": "强",
+   "py": "qiǎng",
+   "reviewed": true,
+   "why": "强解: twist (force an interpretation)"
+  },
+  "2PE.3.16#31": {
+   "w": "强",
+   "py": "qiǎng",
+   "reviewed": true,
+   "why": "强解: twist (force an interpretation)"
+  },
+  "2PE.2.15#6": {
+   "w": "差",
+   "py": "chà",
+   "reviewed": true,
+   "why": "走差了: went astray (not chāi 'send')"
+  },
+  "2PE.2.22#2": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "说得真不错: complement"
+  },
+  "1PE.1.17#15": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "称…的主为父: call him Father"
+  },
+  "2PE.1.5#8": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 分外地殷勤"
   }
  },
  "review_chars": "着了得地还都为行长重中传应觉那便少好曾尽处差数相当种降分背量难教会只发将乐恶调散间正朝和场似乎干几血落薄露撒缝圈铺漂载斗咳擘省藏塞担称没倒宿强",
