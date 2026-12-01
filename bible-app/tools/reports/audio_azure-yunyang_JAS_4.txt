@@ -1,0 +1,17 @@
+JAS.4.1: not checked
+JAS.4.2: not checked
+JAS.4.3: not checked
+JAS.4.4: not checked
+JAS.4.5: not checked
+JAS.4.6: not checked
+JAS.4.7: not checked
+JAS.4.8: not checked
+JAS.4.9: not checked
+JAS.4.10: not checked
+JAS.4.11: not checked
+JAS.4.12: not checked
+JAS.4.13: not checked
+JAS.4.14: not checked
+JAS.4.15: not checked
+JAS.4.16: not checked
+JAS.4.17: not checked

@@ -10,7 +10,7 @@ with the World English Bible, every word tappable, vocabulary + spaced repetitio
 - No invented pinyin or definitions: readings come from pypinyin + CC-CEDICT, corrected only through documented overrides; dictionary senses come from CC-CEDICT; study notes are clearly ours.
 - Chinese first; English only on demand. Dictionary opens on click/tap, never hover.
 - Audio is real Azure TTS (voice `zh-CN-YunyangNeural`); chapters not checked by speech-to-text say so in the player.
-- **Secrets never enter the repo or the chat.** The Azure key lives in a file outside the repo (`$SECRETS`, default `/home/claude/.secrets`, files `azure_speech_key`, `azure_speech_region`). In a new chat, Kayleen copies that file into a folder shared from her computer; Claude reads it from there.
+- **Secrets never enter the repo or the chat.** The Azure key lives in a file outside the repo (`$SECRETS`, default `/home/claude/.secrets`, files `azure_speech_key`, `azure_speech_region`). Kayleen keeps them in `~/Documents/dujing-secrets` on her Mac; in a new chat Claude asks for access to that folder, stages the two files and sets `SECRETS=/mnt/user-data/uploads/dujing-secrets`.
 - Personal data backups (`dujing-backup-*.json`) are never committed.
 
 ## Layout
@@ -26,7 +26,7 @@ dujing/             the future web app (Next.js + TypeScript, npm workspaces) �
 Live website: **https://dujing-public.vercel.app** — Vercel project `dujing-public`, Root Directory `bible-app/public`, preset Other, no build; every push to `main` redeploys automatically (saves to the browser; no accounts yet).
 Claude artifact (private, synced to Kayleen's Claude account; updated only by hand) slug: `c0ef4150-c2f3-4cfa-8fbb-28a276ac63bf` (multi-file; publish with `publish_files`; last published version 1795327516-d422).
 
-## Status (2026-11-30)
+## Status (2026-12-01)
 | Book | Text + words + dictionary | Audio |
 |---|---|---|
 | John 约翰福音 (21) | ✓ | ✓ checked |
@@ -36,10 +36,13 @@ Claude artifact (private, synced to Kayleen's Claude account; updated only by ha
 | Philippians 腓立比书 (4) | ✓ | ✓ voice only |
 | Ephesians 以弗所书 (6) | ✓ | ✓ voice only |
 | Colossians 歌罗西书 (4) | ✓ | ✓ voice only |
+| James 雅各书 (5) | ✓ | ✓ voice only |
+| 1 Peter 彼得前书 (5) | ✓ | ✓ voice only |
+| 2 Peter 彼得后书 (3) | ✓ | ✓ voice only |
 
 Plan ("Option A": Claude Pro, Azure pay-as-you-go, voice only, no speech checks): about 30 sessions;
 finish ≈ mid-February 2027 at 3 sessions/week. Remaining ≈ 876k characters ≈ 55 h audio ≈ $13 TTS.
-Suggested next: James, 1–2 Peter, Ruth, Jonah, then Luke, Acts, Genesis…
+Suggested next: Ruth, Jonah, then Luke, Acts, Genesis…
 
 ## Setup in a fresh session
 ```bash
