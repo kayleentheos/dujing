@@ -26,7 +26,7 @@ dujing/             the future web app (Next.js + TypeScript, npm workspaces) �
 Live website: **https://dujing-public.vercel.app** — Vercel project `dujing-public`, Root Directory `bible-app/public`, preset Other, no build; every push to `main` redeploys automatically (saves to the browser; no accounts yet).
 Claude artifact (private, synced to Kayleen's Claude account; updated only by hand) slug: `c0ef4150-c2f3-4cfa-8fbb-28a276ac63bf` (multi-file; publish with `publish_files`; last published version 1795327516-d422).
 
-## Status (2026-12-01)
+## Status (2026-12-06)
 | Book | Text + words + dictionary | Audio |
 |---|---|---|
 | John 约翰福音 (21) | ✓ | ✓ checked |
@@ -39,6 +39,8 @@ Claude artifact (private, synced to Kayleen's Claude account; updated only by ha
 | James 雅各书 (5) | ✓ | ✓ voice only |
 | 1 Peter 彼得前书 (5) | ✓ | ✓ voice only |
 | 2 Peter 彼得后书 (3) | ✓ | ✓ voice only |
+| 1 Corinthians 哥林多前书 (16) | ✓ | ✓ voice only |
+| 2 Corinthians 哥林多后书 (13) | ✓ | ✓ voice only |
 
 Plan ("Option A": Claude Pro, Azure pay-as-you-go, voice only, no speech checks): about 30 sessions;
 finish ≈ mid-February 2027 at 3 sessions/week. Remaining ≈ 876k characters ≈ 55 h audio ≈ $13 TTS.
