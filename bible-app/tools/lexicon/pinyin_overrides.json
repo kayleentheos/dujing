@@ -60,7 +60,9 @@
   "妻子": "qī zi",
   "定为": "dìng wéi",
   "吃得饱": "chī de bǎo",
-  "烧尽": "shāo jìn"
+  "烧尽": "shāo jìn",
+  "落了空": "luò le kōng",
+  "当得起": "dāng de qǐ"
  },
  "occurrences": {
   "JHN.7.12#1": {
@@ -1266,6 +1268,468 @@
    "py": "de",
    "reviewed": true,
    "why": "adverbial_de: 分外地殷勤"
+  },
+  "1CO.2.10#8": {
+   "w": "了",
+   "py": "le",
+   "reviewed": true,
+   "why": "显明了: sentence particle"
+  },
+  "1CO.1.18#19": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "却为神的大能: is the power of God"
+  },
+  "1CO.1.24#16": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "总为神的能力: is the power of God"
+  },
+  "1CO.3.1#26": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为婴孩的: as babies"
+  },
+  "1CO.4.1#4": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以我们为基督的执事: regard us as servants"
+  },
+  "1CO.4.1#9": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为神奥秘事的管家: as stewards"
+  },
+  "1CO.4.15#10": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为父的: those who are fathers"
+  },
+  "1CO.6.2#10": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为你们所审: passive, judged by you"
+  },
+  "1CO.6.13#29": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "乃是为主: for the Lord"
+  },
+  "1CO.7.9#15": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "嫁娶为妙: better to marry"
+  },
+  "1CO.7.32#12": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "为主的事挂虑: cares for the things of the Lord"
+  },
+  "1CO.7.34#12": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "为主的事挂虑: cares for the things of the Lord"
+  },
+  "1CO.9.5#9": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为妻: as a wife"
+  },
+  "1CO.11.6#19": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为羞愧: regard as shameful"
+  },
+  "1CO.12.13#11": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为奴的: slaves"
+  },
+  "1CO.12.23#5": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "看为不体面: think less honourable"
+  },
+  "1CO.14.11#16": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以我为化外之人: regard me as a foreigner"
+  },
+  "1CO.14.11#26": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以他为化外之人: regard him as a foreigner"
+  },
+  "1CO.15.28#26": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "为万物之主: be all in all"
+  },
+  "1CO.15.34#3": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "醒悟为善: do right"
+  },
+  "1CO.16.15#20": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为念: devote themselves to"
+  },
+  "1CO.3.14#11": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "存得住: complement"
+  },
+  "1CO.9.20#12": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "为要得犹太人: to win Jews"
+  },
+  "1CO.9.20#38": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "为要得…人: to win"
+  },
+  "1CO.9.21#16": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "为要得…人: to win"
+  },
+  "1CO.9.22#14": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "为要得软弱的人: to win the weak"
+  },
+  "1CO.9.25#15": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "要得…冠冕: receive a crown"
+  },
+  "1CO.9.25#24": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "要得…冠冕: receive a crown"
+  },
+  "1CO.10.12#5": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站得稳: complement"
+  },
+  "1CO.10.13#50": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "忍受得住: complement"
+  },
+  "1CO.15.1#25": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得住: complement"
+  },
+  "1CO.16.13#10": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得稳: complement"
+  },
+  "1CO.11.4#8": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.11.5#9": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.11.6#4": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.11.6#25": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.11.7#4": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.11.13#11": {
+   "w": "着",
+   "py": "zhe",
+   "reviewed": true,
+   "why": "蒙着头: durative"
+  },
+  "1CO.9.10#17": {
+   "w": "当",
+   "py": "dāng",
+   "reviewed": true,
+   "why": "耕种的当存着指望: ought to"
+  },
+  "1CO.3.19#27": {
+   "w": "中",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "中了…诡计: caught in their craftiness"
+  },
+  "1CO.11.18#15": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 稍微地信"
+  },
+  "1CO.7.3#5": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "合宜之分: due (duty)"
+  },
+  "1CO.10.18#18": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "有分: share"
+  },
+  "1CO.15.36#7": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what you sow"
+  },
+  "1CO.15.37#3": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what you sow"
+  },
+  "1CO.15.42#8": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what is sown"
+  },
+  "1CO.15.43#1": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what is sown"
+  },
+  "1CO.15.43#14": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what is sown"
+  },
+  "1CO.15.44#1": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "所种的: what is sown"
+  },
+  "1CO.4.10#13": {
+   "w": "倒",
+   "py": "dào",
+   "reviewed": true,
+   "why": "倒是: on the contrary"
+  },
+  "1CO.6.8#1": {
+   "w": "倒",
+   "py": "dào",
+   "reviewed": true,
+   "why": "倒是: on the contrary"
+  },
+  "1CO.15.26#0": {
+   "w": "尽",
+   "py": "jìn",
+   "reviewed": true,
+   "why": "尽末了: the very last"
+  },
+  "1CO.11.14#11": {
+   "w": "长",
+   "py": "cháng",
+   "reviewed": true,
+   "why": "长头发: long hair"
+  },
+  "1CO.11.15#3": {
+   "w": "长",
+   "py": "cháng",
+   "reviewed": true,
+   "why": "长头发: long hair"
+  },
+  "1CO.9.11#7": {
+   "w": "撒",
+   "py": "sǎ",
+   "reviewed": true,
+   "why": "撒在: sow, scatter"
+  },
+  "2CO.11.30#14": {
+   "w": "了",
+   "py": "le",
+   "reviewed": true,
+   "why": "便了: sentence particle"
+  },
+  "2CO.2.3#39": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为自己的快乐: take as my own joy"
+  },
+  "2CO.11.28#7": {
+   "w": "为",
+   "py": "wèi",
+   "reviewed": true,
+   "why": "为众教会挂心: anxiety for the churches"
+  },
+  "2CO.12.10#17": {
+   "w": "为",
+   "py": "wéi",
+   "reviewed": true,
+   "why": "以…为可喜乐的: take pleasure in"
+  },
+  "2CO.1.24#20": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "站立得住: complement"
+  },
+  "2CO.2.5#28": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "说得太重: complement"
+  },
+  "2CO.5.1#14": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "必得…房屋: we have a building"
+  },
+  "2CO.9.7#16": {
+   "w": "得",
+   "py": "de",
+   "reviewed": true,
+   "why": "捐得乐意: complement"
+  },
+  "2CO.2.4#25": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 格外地疼爱"
+  },
+  "2CO.7.15#13": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 恐惧战兢地接待"
+  },
+  "2CO.8.3#18": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 甘心乐意地捐助"
+  },
+  "2CO.13.10#33": {
+   "w": "地",
+   "py": "de",
+   "reviewed": true,
+   "why": "adverbial_de: 严厉地待"
+  },
+  "2CO.8.4#15": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "有分: share"
+  },
+  "2CO.9.6#2": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "少种的: sow sparingly"
+  },
+  "2CO.10.13#11": {
+   "w": "量",
+   "py": "liáng",
+   "reviewed": true,
+   "why": "所量给: measured out"
+  },
+  "2CO.10.15#21": {
+   "w": "量",
+   "py": "liáng",
+   "reviewed": true,
+   "why": "所量给: measured out"
+  },
+  "2CO.4.16#15": {
+   "w": "似",
+   "py": "sì",
+   "reviewed": true,
+   "why": "新似一天: day by day"
+  },
+  "2CO.11.20#2": {
+   "w": "强",
+   "py": "qiǎng",
+   "reviewed": true,
+   "why": "强你们作奴仆: force you into slavery"
+  },
+  "1CO.1.9#25": {
+   "w": "分",
+   "py": "fèn",
+   "reviewed": true,
+   "why": "一同得分: share (in fellowship)"
+  },
+  "1CO.7.30#24": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "无有所得: as though they possessed nothing"
+  },
+  "2CO.9.6#7": {
+   "w": "种",
+   "py": "zhòng",
+   "reviewed": true,
+   "why": "多种的: sow bountifully"
+  },
+  "2CO.5.9#16": {
+   "w": "得",
+   "py": "dé",
+   "reviewed": true,
+   "why": "要得主的喜悦: to please the Lord"
   }
  },
  "review_chars": "着了得地还都为行长重中传应觉那便少好曾尽处差数相当种降分背量难教会只发将乐恶调散间正朝和场似乎干几血落薄露撒缝圈铺漂载斗咳擘省藏塞担称没倒宿强",

@@ -734,6 +734,100 @@
    "book": "2PE",
    "pos": "noun",
    "note": "‘Scriptures’ (WEB “the other Scriptures”, 3:16). In Chinese tradition 经书 also means the Confucian classics."
+  },
+  "所提尼": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Sosthenes — a fellow believer who co-sent this letter with Paul; WEB “Sosthenes” (1:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "革来": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Chloe — a woman whose household reported the Corinthians’ quarrels; 革来氏 = ‘Chloe’s (people)’; WEB “Chloe’s household” (1:11). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚波罗": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Apollos — an eloquent teacher who worked in Corinth after Paul; WEB “Apollos” (1:12). A transliteration, not listed in CC-CEDICT."
+  },
+  "矶法": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Cephas — the Aramaic name of the apostle Peter (彼得); WEB “Cephas” (1:12). A transliteration, not listed in CC-CEDICT."
+  },
+  "基利司布": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Crispus — a synagogue leader in Corinth baptized by Paul; WEB “Crispus” (1:14). A transliteration, not listed in CC-CEDICT."
+  },
+  "该犹@1CO": {
+   "w": "该犹",
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Gaius — a Corinthian believer baptized by Paul; WEB “Gaius” (1:14). A transliteration, not listed in CC-CEDICT."
+  },
+  "司提反@1CO": {
+   "w": "司提反",
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Stephanas — the head of one of the first Christian households in Achaia (not Stephen of Acts, whose name the CUV writes the same way); WEB “Stephanas” (1:16). A transliteration, not listed in CC-CEDICT."
+  },
+  "巴拿巴@1CO": {
+   "w": "巴拿巴",
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Barnabas — Paul’s early missionary partner; WEB “Barnabas” (9:6). A transliteration, not listed in CC-CEDICT."
+  },
+  "加拉太@1CO": {
+   "w": "加拉太",
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Galatia — a Roman province in central Asia Minor; WEB “Galatia” (16:1). A transliteration, not listed in CC-CEDICT."
+  },
+  "福徒拿都": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Fortunatus — a Corinthian who visited Paul; WEB “Fortunatus” (16:17). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚该古": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Achaicus — a Corinthian who visited Paul; WEB “Achaicus” (16:17). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚居拉": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Aquila — a Jewish tentmaker and Paul’s co-worker, husband of Priscilla; WEB “Aquila” (16:19). A transliteration, not listed in CC-CEDICT."
+  },
+  "百基拉": {
+   "book": "1CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Priscilla (Prisca) — Aquila’s wife and Paul’s co-worker; WEB “Priscilla” (16:19). A transliteration, not listed in CC-CEDICT."
+  },
+  "特罗亚": {
+   "book": "2CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Troas — a port city in north-west Asia Minor; WEB “Troas” (2:12). A transliteration, not listed in CC-CEDICT."
+  },
+  "亚哩达": {
+   "book": "2CO",
+   "pos": "proper name",
+   "translit": true,
+   "note": "Aretas — Aretas IV, king of the Nabataeans, whose governor guarded Damascus; WEB “King Aretas” (11:32). A transliteration, not listed in CC-CEDICT."
   }
  }
 }

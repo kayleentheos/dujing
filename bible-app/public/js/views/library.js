@@ -19,6 +19,8 @@ const PLANS = [
   { id: "james5", title: "James in 5 days", zh: "五天读雅各书", desc: "One chapter a day, 雅各书 1–5.", book: "JAS", days: 5 },
   { id: "1peter5", title: "1 Peter in 5 days", zh: "五天读彼得前书", desc: "One chapter a day, 彼得前书 1–5.", book: "1PE", days: 5 },
   { id: "2peter3", title: "2 Peter in 3 days", zh: "三天读彼得后书", desc: "One chapter a day, 彼得后书 1–3.", book: "2PE", days: 3 },
+  { id: "1cor16", title: "1 Corinthians in 16 days", zh: "十六天读哥林多前书", desc: "One chapter a day, 哥林多前书 1–16.", book: "1CO", days: 16 },
+  { id: "2cor13", title: "2 Corinthians in 13 days", zh: "十三天读哥林多后书", desc: "One chapter a day, 哥林多后书 1–13.", book: "2CO", days: 13 },
   { id: "daily", title: "Daily Bible reading", zh: "每日读经", desc: "A passage each day across the whole Bible." },
   { id: "chrono", title: "Chronological Bible", zh: "按年代读经", desc: "The Bible in the order events happened." },
   { id: "year", title: "Bible in a year", zh: "一年读完圣经", desc: "Old and New Testament, 365 readings." },
