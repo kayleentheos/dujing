@@ -77,7 +77,7 @@ Also: `redo BOOK CH` re-records chapters after fixing a reading. Library reading
 - `build/` (bundles, clips, review packets) is not in git; without it, fixing one verse means re-recording the chapter.
 - Combined CUV verses (EPH 6:2–3, COL 2:20–21) need an alignment override; prepare stops and shows them.
 - Azure resource `chinese-english-bible-reading` (East US) is on the Free tier (0.5M characters/month); fine for a few books a month, upgrade before long OT runs.
-- Audio is ~73 MB in git for the NT so far; reassess before the Old Testament (Git LFS or external storage).
+- Audio is ~126 MB in git (13 books, Dec 2026); the whole NT will be roughly 400 MB — reassess before the Old Testament (Git LFS or external storage).
 
 ## Open items
 - John: 拿撒勒 may be voiced sā/sà in older recordings (not re-recorded).
